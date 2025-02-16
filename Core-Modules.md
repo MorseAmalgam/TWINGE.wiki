@@ -19,10 +19,6 @@ Uses ``moderator:read:followers`` to get follower metrics and listen to new foll
 
 ## Monetization ##
 Creates event listeners and endpoints for all Twitch features that involve monetization (Ads, Subscribers, Bit cheers, Hype Trains)
-### Allow Ads ###
-### Allow Bits ###
-### Allow Subscriptions ###
-### Allow Hype Trains ###
 
 ## Moderation ##
 ***INCOMPLETE***
@@ -30,11 +26,9 @@ Creates event listeners and endpoints for all Twitch features that involve monet
 Endpoints and event listeners for moderation tools. Bans, unbans, suspicious activity notifications, etc.
 
 ## Polls / Predictions ##
-### Allow Polls ###
-### Allow Predictions ###
 
 ## Raids ##
 Uses ``channel:manage:raids`` to start and cancel raiding other channels, and listens to the channel.raid event (This does not require a permission scope).
 
 ## Redeems ##
-### Allow Redeems ###
+Implements redeem controls. Please note, redeems have extra limitations - An application can only manage the redeems that it has created.

@@ -2,19 +2,15 @@ TWINGE has a few default endpoints and events it listens to, but much of its fun
 
 ## Chat ##
 Permission options for various chat-related features.
-### Allow Chat ###
-Enables Endpoints:
-- A
+Endpoints:
+- A (Requires Allow Chat: Read)
 - B
 - C
 
-Listens to events:
+Event Listeners:
 - A
-- B
+- B (Requires Allow Shoutout: Manage)
 - C
-### Allow Whisper ###
-### Allow Shoutout ###
-### Allow Announcements ###
 
 ## Follows ##
  ***INCOMPLETE*** 

@@ -15,7 +15,7 @@ Listens to events:
 ### Allow Shoutout ###
 ### Allow Announcements ###
 
-## Follow s##
+## Follows ##
  ***INCOMPLETE*** 
 
 Uses ``moderator:read:followers`` to get follower metrics and listen to new follower events. No permission dropdowns as it only implements a single scope, with no Manage level.

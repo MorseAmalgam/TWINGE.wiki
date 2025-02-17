@@ -32,3 +32,7 @@ Uses ``channel:manage:raids`` to start and cancel raiding other channels, and li
 
 ## Redeems ##
 Implements redeem controls. Please note, redeems have extra limitations - An application can only manage the redeems that it has created.
+
+## Stream Details ##
+***INCOMPLETE***
+Gets and sets information about the broadcaster as a stream and as a viewer (Stream Title, Stream category, List of channels they follow)

@@ -8,6 +8,7 @@
     * [Polls/Predictions](https://github.com/MorseAmalgam/TWINGE/wiki/Core-Modules#polls--predictions)
     * [Raids](https://github.com/MorseAmalgam/TWINGE/wiki/Core-Modules#raids)
     * [Redeems](https://github.com/MorseAmalgam/TWINGE/wiki/Core-Modules#redeems)
+    * [Stream Details](https://github.com/MorseAmalgam/TWINGE/wiki/Core-Modules#stream--details)
   * [External Service Modules](https://github.com/MorseAmalgam/TWINGE/wiki/External-Service-Modules)
     * [Heat](https://github.com/MorseAmalgam/TWINGE/wiki/External-Service-Modules#heat-by-scott-garner)
     * [Pronoun Picker](https://github.com/MorseAmalgam/TWINGE/wiki/External-Service-Modules#pronoun-picker-by-alejo)
